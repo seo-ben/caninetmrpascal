@@ -4,6 +4,33 @@
 @source '../../storage/framework/views/*.php';
 
 @theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+    --font-sans: 'Plus Jakarta Sans', 'Segoe UI', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Outfit', 'Plus Jakarta Sans', 'Segoe UI', ui-sans-serif, system-ui, sans-serif;
+
+    /* Palette de la charte */
+    --color-peach: #fdeee8;
+    --color-peach-deep: #fadccf;
+    --color-brand: #f26b3a;
+    --color-brand-dark: #d9531f;
+    --color-teal: #1fa88a;
+    --color-teal-dark: #178a71;
+    --color-ink: #14142b;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.animate-float {
+    animation: float 4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .animate-float { animation: none; }
+    html { scroll-behavior: auto; }
 }
